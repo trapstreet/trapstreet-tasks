@@ -1,0 +1,9 @@
+name: "agent-browser · GLM-5"
+profile:
+  model: zai.glm-5
+  framework: "agent-browser"
+cmd: node ../case.mjs glm agent-browser
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

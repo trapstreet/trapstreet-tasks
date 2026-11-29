@@ -1,0 +1,9 @@
+name: "ego-lite · gpt-oss-120b"
+profile:
+  model: openai.gpt-oss-120b
+  framework: "ego-lite"
+cmd: node ../case.mjs oss120 ego-lite
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

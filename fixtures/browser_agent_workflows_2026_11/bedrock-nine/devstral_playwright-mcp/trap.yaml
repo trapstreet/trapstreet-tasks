@@ -1,0 +1,9 @@
+name: "Playwright MCP · Devstral 2 123B"
+profile:
+  model: mistral.devstral-2-123b
+  framework: "Playwright MCP"
+cmd: node ../case.mjs devstral playwright-mcp
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

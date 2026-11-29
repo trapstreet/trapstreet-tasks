@@ -1,0 +1,5 @@
+# Stockholm Bedrock browser workflow trials
+
+Each profile selects one model and browser for the public 36-case task at commit 016417a335954257a333ed776e42eaf71ecb71ea. Place the pinned task repository in a checkout named task beside the solution repository, and run the selected profile with the Trapstreet CLI. The contestant receives the complete public question and native browser snapshot. The original task judge checks exact reads and signed write receipts. The action menu and budgets are shared with the November browser study.
+
+BROWSER_RUNTIME_DIR points to the Windows browser runtime containing the pinned Chromium distribution and node_modules. Start gateway.mjs on the worker loopback interface, then point OPENAI_BASE_URL at that loopback gateway. The CLI intercepts this OpenAI-compatible wire format to meter actual response tokens, while the gateway signs requests to Amazon Bedrock Mantle in Stockholm with the worker role. The native pricing cache takes the standard AWS rates in stockholm-prices.json. The input and output columns cover model usage. The EC2 lease is shared. Raw case traces in the private workspace include reusable write receipts.

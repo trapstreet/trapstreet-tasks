@@ -1,0 +1,9 @@
+name: "ego-lite · DeepSeek V3.2"
+profile:
+  model: deepseek.v3.2
+  framework: "ego-lite"
+cmd: node ../case.mjs deepseek ego-lite
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

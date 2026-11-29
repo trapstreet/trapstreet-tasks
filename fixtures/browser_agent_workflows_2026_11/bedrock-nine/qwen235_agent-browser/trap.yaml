@@ -1,0 +1,9 @@
+name: "agent-browser · Qwen3 235B"
+profile:
+  model: qwen.qwen3-235b-a22b-2507
+  framework: "agent-browser"
+cmd: node ../case.mjs qwen235 agent-browser
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

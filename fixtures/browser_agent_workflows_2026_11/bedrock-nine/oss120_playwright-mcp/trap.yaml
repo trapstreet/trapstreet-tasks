@@ -1,0 +1,9 @@
+name: "Playwright MCP · gpt-oss-120b"
+profile:
+  model: openai.gpt-oss-120b
+  framework: "Playwright MCP"
+cmd: node ../case.mjs oss120 playwright-mcp
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

@@ -1,0 +1,9 @@
+name: "agent-browser · Kimi K2.5"
+profile:
+  model: moonshotai.kimi-k2.5
+  framework: "agent-browser"
+cmd: node ../case.mjs kimi agent-browser
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

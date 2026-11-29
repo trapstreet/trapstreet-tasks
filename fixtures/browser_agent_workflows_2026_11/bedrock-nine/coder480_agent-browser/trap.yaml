@@ -1,0 +1,9 @@
+name: "agent-browser · Qwen3 Coder 480B"
+profile:
+  model: qwen.qwen3-coder-480b-a35b-instruct
+  framework: "agent-browser"
+cmd: node ../case.mjs coder480 agent-browser
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

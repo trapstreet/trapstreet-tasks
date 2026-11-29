@@ -1,0 +1,38 @@
+{
+  "deepseek": [
+    "deepseek.v3.2",
+    "DeepSeek V3.2"
+  ],
+  "oss20": [
+    "openai.gpt-oss-20b",
+    "gpt-oss-20b"
+  ],
+  "oss120": [
+    "openai.gpt-oss-120b",
+    "gpt-oss-120b"
+  ],
+  "kimi": [
+    "moonshotai.kimi-k2.5",
+    "Kimi K2.5"
+  ],
+  "glm": [
+    "zai.glm-5",
+    "GLM-5"
+  ],
+  "qwen235": [
+    "qwen.qwen3-235b-a22b-2507",
+    "Qwen3 235B"
+  ],
+  "coder30": [
+    "qwen.qwen3-coder-30b-a3b-instruct",
+    "Qwen3 Coder 30B"
+  ],
+  "coder480": [
+    "qwen.qwen3-coder-480b-a35b-instruct",
+    "Qwen3 Coder 480B"
+  ],
+  "devstral": [
+    "mistral.devstral-2-123b",
+    "Devstral 2 123B"
+  ]
+}

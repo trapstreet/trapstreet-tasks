@@ -1,0 +1,9 @@
+name: "ego-lite · Qwen3 Coder 30B"
+profile:
+  model: qwen.qwen3-coder-30b-a3b-instruct
+  framework: "ego-lite"
+cmd: node ../case.mjs coder30 ego-lite
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

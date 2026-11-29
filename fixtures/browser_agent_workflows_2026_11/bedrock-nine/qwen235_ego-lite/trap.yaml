@@ -1,0 +1,9 @@
+name: "ego-lite · Qwen3 235B"
+profile:
+  model: qwen.qwen3-235b-a22b-2507
+  framework: "ego-lite"
+cmd: node ../case.mjs qwen235 ego-lite
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

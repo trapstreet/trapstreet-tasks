@@ -1,0 +1,9 @@
+name: "agent-browser · DeepSeek V3.2"
+profile:
+  model: deepseek.v3.2
+  framework: "agent-browser"
+cmd: node ../case.mjs deepseek agent-browser
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

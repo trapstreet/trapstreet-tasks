@@ -1,0 +1,9 @@
+name: "ego-lite · Devstral 2 123B"
+profile:
+  model: mistral.devstral-2-123b
+  framework: "ego-lite"
+cmd: node ../case.mjs devstral ego-lite
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

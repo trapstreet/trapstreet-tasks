@@ -1,0 +1,9 @@
+name: "agent-browser · Devstral 2 123B"
+profile:
+  model: mistral.devstral-2-123b
+  framework: "agent-browser"
+cmd: node ../case.mjs devstral agent-browser
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

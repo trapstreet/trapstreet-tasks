@@ -1,0 +1,9 @@
+name: "Playwright MCP · GLM-5"
+profile:
+  model: zai.glm-5
+  framework: "Playwright MCP"
+cmd: node ../case.mjs glm playwright-mcp
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

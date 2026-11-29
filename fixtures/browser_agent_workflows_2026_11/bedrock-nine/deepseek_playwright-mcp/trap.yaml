@@ -1,0 +1,9 @@
+name: "Playwright MCP · DeepSeek V3.2"
+profile:
+  model: deepseek.v3.2
+  framework: "Playwright MCP"
+cmd: node ../case.mjs deepseek playwright-mcp
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

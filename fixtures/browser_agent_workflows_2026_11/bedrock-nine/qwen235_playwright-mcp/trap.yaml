@@ -1,0 +1,9 @@
+name: "Playwright MCP · Qwen3 235B"
+profile:
+  model: qwen.qwen3-235b-a22b-2507
+  framework: "Playwright MCP"
+cmd: node ../case.mjs qwen235 playwright-mcp
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

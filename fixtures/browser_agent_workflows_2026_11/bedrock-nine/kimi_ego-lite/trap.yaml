@@ -1,0 +1,9 @@
+name: "ego-lite · Kimi K2.5"
+profile:
+  model: moonshotai.kimi-k2.5
+  framework: "ego-lite"
+cmd: node ../case.mjs kimi ego-lite
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

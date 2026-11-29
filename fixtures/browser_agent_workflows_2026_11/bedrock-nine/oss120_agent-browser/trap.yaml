@@ -1,0 +1,9 @@
+name: "agent-browser · gpt-oss-120b"
+profile:
+  model: openai.gpt-oss-120b
+  framework: "agent-browser"
+cmd: node ../case.mjs oss120 agent-browser
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

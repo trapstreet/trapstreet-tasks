@@ -1,0 +1,9 @@
+name: "Playwright MCP · Qwen3 Coder 30B"
+profile:
+  model: qwen.qwen3-coder-30b-a3b-instruct
+  framework: "Playwright MCP"
+cmd: node ../case.mjs coder30 playwright-mcp
+timeout: 420
+tasks:
+  browser-workflows:
+    source: ../../../../../task/tasks/browser_agent_workflows

@@ -1,0 +1,114 @@
+{
+  "kind": "browser operation qualification",
+  "region": "eu-central-1",
+  "fixture": "fresh localhost page inside the worker",
+  "assertion": "read the changed page after activating Save draft",
+  "model_inference": false,
+  "qualified": [
+    {
+      "tool": "playwright",
+      "version": "1.56.1",
+      "chromium": "141.0.7390.37",
+      "observed": true,
+      "build": "trapstreet-browser-qualification-1130:418dc891-a5d7-4c45-9698-136e2854938c"
+    },
+    {
+      "tool": "puppeteer-core",
+      "version": "24.24.1",
+      "chromium": "141.0.7390.37",
+      "observed": true,
+      "build": "trapstreet-browser-qualification-1130:418dc891-a5d7-4c45-9698-136e2854938c"
+    },
+    {
+      "tool": "agent-browser",
+      "version": "0.45.0",
+      "chromium": "141.0.7390.37",
+      "observed": true,
+      "build": "trapstreet-browser-qualification-1130:418dc891-a5d7-4c45-9698-136e2854938c"
+    },
+    {
+      "tool": "playwright-mcp",
+      "version": "0.0.86",
+      "chromium": "141.0.7390.37",
+      "observed": true,
+      "build": "trapstreet-browser-qualification-1130:418dc891-a5d7-4c45-9698-136e2854938c"
+    },
+    {
+      "tool": "chrome-devtools-mcp",
+      "version": "1.14.0",
+      "chromium": "141.0.7390.37",
+      "observed": true,
+      "build": "trapstreet-browser-qualification-1130:418dc891-a5d7-4c45-9698-136e2854938c"
+    },
+    {
+      "tool": "stagehand",
+      "version": "4.5.0",
+      "chromium": "159.0.8154.6",
+      "observed": true,
+      "build": "trapstreet-browser-qualification-1130:5c1351bb-251b-44ef-b764-6765228697a2"
+    },
+    {
+      "tool": "browser-use",
+      "version": "1.0.9",
+      "chromium": "159.0.8154.6",
+      "observed": true,
+      "build": "trapstreet-browser-qualification-1130:5c1351bb-251b-44ef-b764-6765228697a2"
+    }
+  ],
+  "attempts": [
+    {
+      "build": "trapstreet-browser-qualification-1130:8e52b4aa-db2c-42f5-a06b-0f62295a0c2f",
+      "output": [
+        "QUAL {\"tool\":\"playwright\",\"success\":true,\"ms\":5429}",
+        "QUAL {\"tool\":\"puppeteer-core\",\"success\":true,\"ms\":493}",
+        "QUAL {\"tool\":\"agent-browser\",\"success\":true,\"ms\":1008}",
+        "QUAL {\"tool\":\"playwright-mcp\",\"success\":true,\"ms\":1346}",
+        "QUAL {\"tool\":\"chrome-devtools-mcp\",\"success\":false,\"error\":\"Error: Input validation error: Invalid arguments for tool take_snapshot: pageId: Invalid input: expected number, received undefined\"}"
+      ]
+    },
+    {
+      "build": "trapstreet-browser-qualification-1130:418dc891-a5d7-4c45-9698-136e2854938c",
+      "output": [
+        "QUAL {\"tool\":\"playwright\",\"success\":true,\"ms\":6134}",
+        "QUAL {\"tool\":\"puppeteer-core\",\"success\":true,\"ms\":464}",
+        "QUAL {\"tool\":\"agent-browser\",\"success\":true,\"ms\":864}",
+        "QUAL {\"tool\":\"playwright-mcp\",\"success\":true,\"ms\":1314}",
+        "QUAL {\"tool\":\"chrome-devtools-mcp\",\"success\":true,\"ms\":1542}"
+      ]
+    },
+    {
+      "build": "trapstreet-browser-qualification-1130:0d51a428-c74a-4c4e-8b32-37583fa65aed",
+      "output": [
+        "Error: Method not available."
+      ]
+    },
+    {
+      "build": "trapstreet-browser-qualification-1130:54ced5d5-9294-4681-affa-67f842048827",
+      "output": [
+        "Error: Browser context is unavailable. Attach the browser with await Stagehand.create({ browser }).",
+        "NATIVE_QUAL browser-use PASS"
+      ]
+    },
+    {
+      "build": "trapstreet-browser-qualification-1130:5c1351bb-251b-44ef-b764-6765228697a2",
+      "output": [
+        "NATIVE_QUAL stagehand PASS",
+        "NATIVE_QUAL browser-use PASS"
+      ]
+    }
+  ],
+  "next_matrix": {
+    "cases_per_cell": 36,
+    "completed_cloud_model_cells": 0,
+    "bedrock": {
+      "observations": [
+        "Nova Lite Converse in eu-central-1 and eu-west-1 returned ThrottlingException (too many tokens per day).",
+        "Listed model inference max tokens per day for Nova Lite in eu-west-1: 0. Service Quotas marked this quota non-adjustable.",
+        "Nova 2 Lite and Nova Pro also returned daily throttling in eu-west-1."
+      ]
+    },
+    "vertex": {
+      "status": "awaiting a Google Cloud identity authorized for the benchmark worker"
+    }
+  }
+}

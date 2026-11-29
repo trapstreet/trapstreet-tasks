@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.1178.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@playwright/mcp": "^0.0.86",
+    "agent-browser": "^0.45.0"
+  }
+}

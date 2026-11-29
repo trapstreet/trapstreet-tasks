@@ -1,0 +1,17 @@
+{
+  "tool": "playwright-mcp",
+  "tool_version": "0.0.86",
+  "model": "qwen.qwen3-32b",
+  "provider": "Amazon Bedrock Mantle",
+  "region": "eu-north-1",
+  "command": [
+    "node",
+    "runner.mjs",
+    "playwright-mcp",
+    "bedrock"
+  ],
+  "runtime": "Windows Server 2022 / Node.js 22.16.0",
+  "task_commit": "016417a335954257a333ed776e42eaf71ecb71ea",
+  "platform_session": "rs_le81txkn4law6x6f",
+  "judge_build": "trapstreet-browser-judge-1130:7da03295-01b4-43ea-99f7-03c259bb8cd5"
+}

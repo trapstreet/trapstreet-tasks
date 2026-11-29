@@ -1,0 +1,17 @@
+{
+  "tool": "ego-lite",
+  "tool_version": "0.6.4.22",
+  "model": "qwen.qwen3-32b",
+  "provider": "Amazon Bedrock Mantle",
+  "region": "eu-north-1",
+  "command": [
+    "node",
+    "runner.mjs",
+    "ego-lite",
+    "bedrock"
+  ],
+  "runtime": "Windows Server 2022 / Node.js 22.16.0",
+  "task_commit": "016417a335954257a333ed776e42eaf71ecb71ea",
+  "platform_session": "rs_62qlbj12912r4hp6",
+  "judge_build": "trapstreet-browser-judge-1130:7da03295-01b4-43ea-99f7-03c259bb8cd5"
+}

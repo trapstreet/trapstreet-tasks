@@ -1,0 +1,5 @@
+Enter T4023 in the embedded partner form and submit.
+
+Open https://a7z227rou7.execute-api.eu-central-1.amazonaws.com/case/frame_4416
+
+After the change is saved, submit only the complete receipt shown in the workspace.

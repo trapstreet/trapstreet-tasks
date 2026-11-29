@@ -1,0 +1,5 @@
+In the signed-in demo workspace, open Birch and assign ticket T3173 to Ash.
+
+Open https://a7z227rou7.execute-api.eu-central-1.amazonaws.com/case/handoff_4502
+
+After the change is saved, submit only the complete receipt shown in the workspace.

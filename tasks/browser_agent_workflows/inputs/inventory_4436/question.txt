@@ -1,0 +1,5 @@
+Return only the number of units of Yew in stock.
+
+Open https://a7z227rou7.execute-api.eu-central-1.amazonaws.com/case/inventory_4436
+
+Submit only the requested value.

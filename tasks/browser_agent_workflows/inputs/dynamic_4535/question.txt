@@ -1,0 +1,5 @@
+Load pending shipments and release shipment Willow-133.
+
+Open https://a7z227rou7.execute-api.eu-central-1.amazonaws.com/case/dynamic_4535
+
+After the change is saved, submit only the complete receipt shown in the workspace.

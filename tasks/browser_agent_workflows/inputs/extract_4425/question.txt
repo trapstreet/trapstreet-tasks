@@ -1,0 +1,5 @@
+Return only the tracking reference for Cedar-660.
+
+Open https://a7z227rou7.execute-api.eu-central-1.amazonaws.com/case/extract_4425
+
+Submit only the requested value.

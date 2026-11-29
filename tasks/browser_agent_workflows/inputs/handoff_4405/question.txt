@@ -1,0 +1,5 @@
+In the signed-in demo workspace, open Pine and assign ticket T6248 to Maple.
+
+Open https://a7z227rou7.execute-api.eu-central-1.amazonaws.com/case/handoff_4405
+
+After the change is saved, submit only the complete receipt shown in the workspace.

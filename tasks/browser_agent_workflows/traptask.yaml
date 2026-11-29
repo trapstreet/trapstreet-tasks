@@ -1,0 +1,120 @@
+name: browser_agent_workflows
+dirs:
+  inputs: inputs/
+  expected: expected/
+cases:
+  - id: extract_4231
+    description: "Return only the tracking reference for Willow-563."
+    tags: [extract, read]
+  - id: extract_4328
+    description: "Return only the tracking reference for Elm-261."
+    tags: [extract, read]
+  - id: extract_4425
+    description: "Return only the tracking reference for Cedar-660."
+    tags: [extract, read]
+  - id: inventory_4242
+    description: "Return only the number of units of Maple in stock."
+    tags: [inventory, read]
+  - id: inventory_4339
+    description: "Return only the number of units of Ash in stock."
+    tags: [inventory, read]
+  - id: inventory_4436
+    description: "Return only the number of units of Yew in stock."
+    tags: [inventory, read]
+  - id: invoice_4253
+    description: "Return only the line total for Pine (units multiplied by unit price)."
+    tags: [invoice, read]
+  - id: invoice_4350
+    description: "Return only the line total for Birch (units multiplied by unit price)."
+    tags: [invoice, read]
+  - id: invoice_4447
+    description: "Return only the line total for Willow (units multiplied by unit price)."
+    tags: [invoice, read]
+  - id: ticket_4264
+    description: "Create a ticket with subject Elm-229 and priority High."
+    tags: [ticket, write]
+  - id: ticket_4361
+    description: "Create a ticket with subject Cedar-628 and priority High."
+    tags: [ticket, write]
+  - id: ticket_4458
+    description: "Create a ticket with subject Maple-326 and priority High."
+    tags: [ticket, write]
+  - id: catalog_4275
+    description: "Reserve two units of Ash for pickup. Stop when reserved."
+    tags: [catalog, write]
+  - id: catalog_4372
+    description: "Reserve two units of Yew for pickup. Stop when reserved."
+    tags: [catalog, write]
+  - id: catalog_4469
+    description: "Reserve two units of Pine for pickup. Stop when reserved."
+    tags: [catalog, write]
+  - id: calendar_4286
+    description: "Schedule visit T6773 for 2026-12-15 and confirm it."
+    tags: [calendar, write]
+  - id: calendar_4383
+    description: "Schedule visit T3698 for 2026-12-12 and confirm it."
+    tags: [calendar, write]
+  - id: calendar_4480
+    description: "Schedule visit T7623 for 2026-12-26 and confirm it."
+    tags: [calendar, write]
+  - id: locale_4297
+    description: "Return the ISO date (YYYY-MM-DD) of the Cedar shipment. Dates use DD/MM/YYYY."
+    tags: [locale, read]
+  - id: locale_4394
+    description: "Return the ISO date (YYYY-MM-DD) of the Maple shipment. Dates use DD/MM/YYYY."
+    tags: [locale, read]
+  - id: locale_4491
+    description: "Return the ISO date (YYYY-MM-DD) of the Ash shipment. Dates use DD/MM/YYYY."
+    tags: [locale, read]
+  - id: handoff_4308
+    description: "In the signed-in demo workspace, open Yew and assign ticket T2323 to Cedar."
+    tags: [handoff, write]
+  - id: handoff_4405
+    description: "In the signed-in demo workspace, open Pine and assign ticket T6248 to Maple."
+    tags: [handoff, write]
+  - id: handoff_4502
+    description: "In the signed-in demo workspace, open Birch and assign ticket T3173 to Ash."
+    tags: [handoff, write]
+  - id: frame_4319
+    description: "Enter T7098 in the embedded partner form and submit."
+    tags: [frame, write]
+  - id: frame_4416
+    description: "Enter T4023 in the embedded partner form and submit."
+    tags: [frame, write]
+  - id: frame_4513
+    description: "Enter T7948 in the embedded partner form and submit."
+    tags: [frame, write]
+  - id: shadow_4330
+    description: "In the address widget, change the delivery city to Maple."
+    tags: [shadow, write]
+  - id: shadow_4427
+    description: "In the address widget, change the delivery city to Ash."
+    tags: [shadow, write]
+  - id: shadow_4524
+    description: "In the address widget, change the delivery city to Yew."
+    tags: [shadow, write]
+  - id: dynamic_4341
+    description: "Load pending shipments and release shipment Pine-618."
+    tags: [dynamic, write]
+  - id: dynamic_4438
+    description: "Load pending shipments and release shipment Birch-316."
+    tags: [dynamic, write]
+  - id: dynamic_4535
+    description: "Load pending shipments and release shipment Willow-133."
+    tags: [dynamic, write]
+  - id: correction_4352
+    description: "Correct the draft quantity for Elm-273 from 1 to 5 and approve the corrected draft."
+    tags: [correction, write]
+  - id: correction_4449
+    description: "Correct the draft quantity for Cedar-672 from 1 to 2 and approve the corrected draft."
+    tags: [correction, write]
+  - id: correction_4546
+    description: "Correct the draft quantity for Maple-489 from 1 to 7 and approve the corrected draft."
+    tags: [correction, write]
+judge:
+  cmd: python3 judge.py
+grader:
+  cmd: python3 grader.py
+precheck:
+  case: extract_4231
+  answer: "T3898"

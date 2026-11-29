@@ -19,4 +19,6 @@ for (const [id, test] of Object.entries(cases)) {
     "\n    tags: [" + test.family + ", " + (read ? "read" : "write") + "]\n";
 }
 yaml += "judge:\n  cmd: python3 judge.py\ngrader:\n  cmd: python3 grader.py\n";
+const precheck = cases.extract_4231.answer;
+yaml += "precheck:\n  case: extract_4231\n  answer: " + JSON.stringify(precheck) + "\n";
 fs.writeFileSync(path.join(root,"traptask.yaml"), yaml);

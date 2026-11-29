@@ -115,3 +115,6 @@ judge:
   cmd: python3 judge.py
 grader:
   cmd: python3 grader.py
+precheck:
+  case: extract_4231
+  answer: "T3898"

@@ -1,0 +1,23 @@
+{
+  "version": "0.2",
+  "phases": {
+    "install": {
+      "runtime-versions": {
+        "nodejs": 22,
+        "python": "3.12"
+      },
+      "commands": [
+        "mkdir -p /tmp/natives && cd /tmp/natives && npm init -y && npm install --no-audit --no-fund @browserbasehq/stagehand@4.5.0 playwright@1.65.1",
+        "cd /tmp/natives && npx --no-install playwright install --with-deps chromium",
+        "pip install -q uv && uv venv --python 3.12 /tmp/natives/venv && uv pip install --python /tmp/natives/venv/bin/python browser-use==1.0.9"
+      ]
+    },
+    "build": {
+      "commands": [
+        "cd /tmp/natives && cat > sh.mjs <<'JS_EOF'\nimport {localBrowser,Stagehand} from '@browserbasehq/stagehand';\nconst b=await localBrowser.launch({executablePath:process.env.CHROME_BIN,headless:true,args:['--enable-unsafe-extension-debugging','--no-sandbox','--disable-dev-shm-usage']});\nlet agent;try{agent=await Stagehand.create({browser:b});const [p]=await b.context.pages();await p.goto('http://127.0.0.1:8044/');await p.locator('button').click();const t=await p.locator('h1').textContent();if(t!=='Saved on worker')throw Error('missing acknowledgement: '+t);console.log('NATIVE_QUAL stagehand PASS')}finally{if(agent)await agent.close();await b.close()}\nJS_EOF",
+        "cd /tmp/natives && cat > bu.py <<'PY_EOF'\nimport asyncio, os\nfrom pathlib import Path\nfrom browser_use import Browser\nfrom browser_use.repl.session import Repl\nasync def main():\n    b=Browser('chromium',executable_path=os.environ['CHROME_BIN'],headless=True,allowed_domains=['127.0.0.1'])\n    repl=None\n    try:\n        env=await b.start()\n        work=Path('/tmp/native-bu-repl')\n        work.mkdir(exist_ok=True)\n        repl=Repl(work,env=env)\n        await repl.start()\n        script=\"\"\"import time\ncdp('Page.navigate',url='http://127.0.0.1:8044/')\ntime.sleep(1)\nprint(cdp('Runtime.evaluate',expression=\"document.querySelector('button').click();document.querySelector('h1').textContent\",returnByValue=True))\"\"\"\n        out=await repl.call('exec',script,timeout=30)\n        if 'Saved on worker' not in str(out.get('output','')): raise RuntimeError(str(out)[:620])\n        print('NATIVE_QUAL browser-use PASS')\n    finally:\n        if repl: await repl.close()\n        await b.stop()\nasyncio.run(main())\nPY_EOF",
+        "cd /tmp/natives\nmkdir -p html\ncat > html/index.html <<'HTML'\n<!doctype html><title>Qualification</title><button onclick=\"this.outerHTML='<h1>Saved on worker</h1>'\">Save draft</button>\nHTML\npython -m http.server 8044 --bind 127.0.0.1 --directory html >/tmp/http-log 2>&1 &\nserver=$!\ntrap 'kill \"$server\"' EXIT\nexport CHROME_BIN=$(node -e \"console.log(require('playwright').chromium.executablePath())\")\nexport ANONYMIZED_TELEMETRY=false\nrc=0\ntimeout 75 node sh.mjs || rc=2\ntimeout 100 venv/bin/python bu.py || rc=2\nexit \"$rc\""
+      ]
+    }
+  }
+}
